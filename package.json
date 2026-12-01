@@ -1,0 +1,14 @@
+{
+  "name": "studytime",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.js",
+    "start": "node scripts/dev.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

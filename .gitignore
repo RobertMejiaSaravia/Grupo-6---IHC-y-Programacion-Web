@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+dist/
+.netlify/
+node_modules/
+*.log

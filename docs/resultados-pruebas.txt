@@ -1,0 +1,32 @@
+
+> studytime@3.0.0 test
+> node --test tests/*.test.js
+
+✔ agente: lectura limitada y modo local funcional (15.326721ms)
+✔ agente: propuesta exige confirmación y respeta roles y cupos (7.130516ms)
+✔ chat: método, clave ausente y herramientas declaradas (5.425434ms)
+✔ chat: llamada REST al modelo, devuelve functionCall y no expone clave (3.190203ms)
+✔ Open Library: consulta y transformación segura; error externo (2.277316ms)
+✔ seed idempotente: diez grupos, diez usuarios y cupos coherentes (10.631387ms)
+✔ registro, validación, contraseña no guardada en texto plano y login (70.633842ms)
+✔ creación y validación de fechas y horario, organizador y primera sesión (9.32782ms)
+✔ solicitud, duplicados, rechazo de permisos y aceptación (2.544238ms)
+✔ capacidad se vuelve a comprobar al aceptar, transferencia y abandono (3.077803ms)
+✔ propuestas de sesión, asistencia, actividad colaborativa y archivo (6.126172ms)
+✔ materiales seguros, perfil, notificaciones y filtros (3.796287ms)
+✔ menú lateral: 11 destinos existentes, una sección activa y contadores reales (17.960754ms)
+✔ menú lateral: contracción persistente y apertura/cierre móvil (2.271736ms)
+✔ las 20 pantallas privadas de contenido renderizan y todos sus enlaces y acciones están definidos (49.890491ms)
+✔ exploración: búsqueda, filtro y botón Limpiar tienen controladores (4.268189ms)
+✔ las vistas restringidas bloquean a no integrantes y no organizadores (1.599794ms)
+✔ 25 HTML válidos en rutas, imágenes temáticas locales y módulos sin referencias rotas (2.961547ms)
+✔ asistente local: plan académico y solicitud con confirmación explícita (5.571955ms)
+✔ clics en tareas, notificaciones, solicitudes y calendario cambian datos o vista (15.631511ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 264.200643
